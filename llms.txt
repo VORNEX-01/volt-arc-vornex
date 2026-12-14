@@ -1,0 +1,25 @@
+# VOLT Arc
+
+A cinematic electric motorcycle concept website built with HTML, CSS, JavaScript, GSAP, Lenis, and Three.js.
+
+## Summary
+
+A responsive, dark landing page concept for a fictional electric hypersport motorcycle. Includes scroll-driven animation, interactive ride modes, and a procedural Three.js motor.
+
+## Run locally
+
+Run a static server from the project root:
+
+```bash
+npx serve .
+```
+
+## Main files
+
+- `index.html`: page structure, styles, and interactions
+- `assets/motor.js`: procedural 3D motor
+- `assets/`: visual assets
+
+## Notes
+
+The project requires no build step. Product specifications and performance figures are fictional visual-concept content.
